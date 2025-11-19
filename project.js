@@ -32,7 +32,7 @@ function onSubmit(e) {
     li.appendChild(document.createTextNode(`${nameInput.value}: ${emailInput.value}`));
 
     // Add HTML
-    // li.innerHTML = `<strong>${nameInput.value}</strong>e: ${emailInput.value}`;
+    // li.innerHTML = `<strong>${nameInput.value}</strong>e: ${emailInput.value}`;`
 
     // Append to ul
     userList.appendChild(li);
